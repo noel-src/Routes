@@ -1,0 +1,50 @@
+.lista-container {
+  text-align: center;
+  color: white;
+  background-color: #1e1e1e;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.btn {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn.voltar {
+  background-color: #6c757d;
+}
+
+.btn.gerar {
+  background-color: #007bff;
+}
+
+.tabela-viagens {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #2a2a2a;
+  color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tabela-viagens th,
+.tabela-viagens td {
+  border: 1px solid #444;
+  padding: 8px;
+  text-align: center;
+}
+
+.tabela-viagens th {
+  background-color: #333;
+}

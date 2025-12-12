@@ -1,0 +1,10 @@
+.university-logo-top-left {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.university-logo-top-left img {
+  width: 80px;
+  height: auto;
+}

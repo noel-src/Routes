@@ -1,0 +1,19 @@
+.monitor-wrapper {
+  padding: 20px;
+}
+
+.monitor-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.monitor-wrapper th, .monitor-wrapper td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.monitor-wrapper input {
+  padding: 4px;
+  text-align: center;
+}

@@ -1,0 +1,200 @@
+.home-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  background: null; /* fundo escuro como o water.css dark */
+  color: white;
+}
+
+/* Logo */
+.university-logo img {
+  width: 90px;
+  margin-top: 20px;
+  filter: drop-shadow(0 0 4px rgba(255,255,255,0.2));
+}
+
+/* Conteúdo principal */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 20px;
+}
+
+.main-content h1 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Botões principais */
+.buttons-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+  width: 100%;
+  max-width: 250px;
+}
+
+.btn.marcar { background-color: #007bff; }
+.btn.lista { background-color: #28a745; }
+.btn.cancelar { background-color: #dc3545; }
+.btn.perfil { background-color: #6c63ff; }
+
+.btn:hover { opacity: 0.85; }
+
+/* Card de perfil */
+.profile-card {
+  margin-top: 20px;
+  background-color: rgba(40, 40, 40, 0.9);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  text-align: left;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.profile-card h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.profile-card p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+/* Card da tela Marcar Viagem */
+.marcar-card {
+  margin-top: 20px;
+  background-color: rgba(40, 40, 40, 0.9);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.marcar-card h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.marcar-card label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.marcar-card select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #1e1e1e;
+  color: white;
+  font-size: 15px;
+}
+
+.marcar-card select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.marcar-card .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Barra inferior */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  width: 100%;
+  padding: 10px 0;
+  border-top: 1px solid #333;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.icon {
+  font-size: 26px;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.icon:hover {
+  color: #1e90ff;
+  transform: scale(1.1);
+}
+
+.icon.active {
+  color: #1e90ff;
+}
+
+.lista-container {
+  margin-top: 20px;
+  width: 95%;
+  max-width: 600px;
+  overflow-x: auto;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.lista-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+  background-color: rgba(40, 40, 40, 0.9);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.lista-tabela th, .lista-tabela td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.lista-tabela th {
+  background-color: rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.lista-tabela tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
